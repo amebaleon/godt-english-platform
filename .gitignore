@@ -1,0 +1,15 @@
+node_modules/
+.next/
+.netlify/
+.vercel/
+out/
+coverage/
+test-results/
+playwright-report/
+*.tsbuildinfo
+.env
+.env.local
+.env.*.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*

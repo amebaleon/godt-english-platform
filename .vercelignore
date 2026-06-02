@@ -1,0 +1,10 @@
+node_modules
+.next
+.netlify
+test-results
+playwright-report
+coverage
+godt_english_site_product_plan.docx
+.env
+.env.local
+.env.*.local

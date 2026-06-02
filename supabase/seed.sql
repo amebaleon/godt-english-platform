@@ -1,0 +1,2 @@
+-- Demo seed data should be inserted after creating auth users in Supabase.
+-- Keep this file free of real student phone numbers or production credentials.
